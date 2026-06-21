@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# ML outputs
+outputs/
+*.pt
+*.safetensors
+*.bin
+wandb/
+
+# Data (large files — track only metadata / scripts)
+data/raw/
+data/processed/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
